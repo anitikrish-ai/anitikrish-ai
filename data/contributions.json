@@ -4,19 +4,12 @@
   "username": "anitikrish-ai",
   "source_url": "https://github.com/users/anitikrish-ai/contributions",
   "source_note": "Scraped public HTML contribution calendar (about the last year); not the authenticated GraphQL API.",
-  "fetched_at": "2026-12-19T09:15:49Z",
-  "range_from": "2025-12-14",
-  "range_to": "2026-12-19",
+  "fetched_at": "2026-12-20T09:25:12Z",
+  "range_from": "2025-12-21",
+  "range_to": "2026-12-20",
   "total_reported": 764,
   "counts_available": true,
   "days": [
-    {"date":"2025-12-14","level":0,"count":0},
-    {"date":"2025-12-15","level":0,"count":0},
-    {"date":"2025-12-16","level":0,"count":0},
-    {"date":"2025-12-17","level":0,"count":0},
-    {"date":"2025-12-18","level":0,"count":0},
-    {"date":"2025-12-19","level":0,"count":0},
-    {"date":"2025-12-20","level":0,"count":0},
     {"date":"2025-12-21","level":0,"count":0},
     {"date":"2025-12-22","level":0,"count":0},
     {"date":"2025-12-23","level":0,"count":0},
@@ -380,6 +373,7 @@
     {"date":"2026-12-16","level":1,"count":1},
     {"date":"2026-12-17","level":3,"count":14},
     {"date":"2026-12-18","level":0,"count":0},
-    {"date":"2026-12-19","level":0,"count":0}
+    {"date":"2026-12-19","level":0,"count":0},
+    {"date":"2026-12-20","level":0,"count":0}
   ]
 }
